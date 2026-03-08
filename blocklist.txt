@@ -1,0 +1,20 @@
+# Zenwall blocklist - one domain per line
+# Lines starting with # are ignored
+# Add domains you want blocked during focus sessions
+
+youtube.com
+www.youtube.com
+m.youtube.com
+reddit.com
+www.reddit.com
+old.reddit.com
+instagram.com
+www.instagram.com
+twitter.com
+www.twitter.com
+x.com
+www.x.com
+facebook.com
+www.facebook.com
+tiktok.com
+www.tiktok.com
